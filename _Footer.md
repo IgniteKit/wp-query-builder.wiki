@@ -1,1 +1,1 @@
-(c) 2019 - [10 Quality](https://www.10quality.com/) - Query Builder Library for Wordpress
+(c) 2025 - [CodeVerve](https://codeverve.com/) - Query Builder Library for Wordpress

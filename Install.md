@@ -2,5 +2,5 @@ This package/library uses and requires [**composer**](https://getcomposer.org/) 
 
 Composer command:
 ```bash
-composer require 10quality/wp-query-builder
+composer require ignitekit/wp-query-builder
 ```

@@ -1,4 +1,4 @@
-Wordpress hooks related to the [DataModel](https://github.com/10quality/wp-query-builder/wiki/Data-Model) class.
+Wordpress hooks related to the [DataModel](https://github.com/IgniteKit/wp-query-builder/wiki/Data-Model) class.
 
 *NOTE:* Replace `{table}` with the model's table name; following the samples in at the *DataModel* article, in the following samples. `{table}` would be replaced with `model_table`.
 
@@ -6,7 +6,7 @@ Wordpress hooks related to the [DataModel](https://github.com/10quality/wp-query
 
 ## Filter: data_model_{table}_excluded_save_fields
 
-Filters the default retuned value in `protected_properties()` (See [documentation](https://github.com/10quality/wp-query-builder/wiki/Data-Model#attributes-excluded-from-insert)).
+Filters the default retuned value in `protected_properties()` (See [documentation](https://github.com/IgniteKit/wp-query-builder/wiki/Data-Model#attributes-excluded-from-insert)).
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Filters the default retuned value in `protected_properties()` (See [documentatio
 
 ## Action: data_model_{table}_updated
 
-Triggered by the model's `save()` method (See [documentation](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#save)) after data is updated in the database.
+Triggered by the model's `save()` method (See [documentation](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#save)) after data is updated in the database.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ Triggered by the model's `save()` method (See [documentation](https://github.com
 
 ## Action: data_model_{table}_inserted
 
-Triggered by the model's `save()` or `static::inserted()` methods (See [documentation](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#save)) after data is saved in the database.
+Triggered by the model's `save()` or `static::inserted()` methods (See [documentation](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#save)) after data is saved in the database.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Triggered by the model's `save()` or `static::inserted()` methods (See [document
 
 ## Action: data_model_{table}_save
 
-Triggered by the model's `save()` method (See [documentation](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#save)) after data is saved in the database (inserted or updated).
+Triggered by the model's `save()` method (See [documentation](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#save)) after data is saved in the database (inserted or updated).
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ Triggered by the model's `save()` method (See [documentation](https://github.com
 
 ## Action: data_model_{table}_deleted
 
-Triggered by the model's `delete()` method (See [documentation](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#delete)) after record is deleted from the database.
+Triggered by the model's `delete()` method (See [documentation](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#delete)) after record is deleted from the database.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ Triggered by the model's `delete()` method (See [documentation](https://github.c
 
 ## Filter: data_model_{table}
 
-Triggered when the model is filled with data when `sataitc::find()` is called (See [documentation](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#find)).
+Triggered when the model is filled with data when `sataitc::find()` is called (See [documentation](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#find)).
 
 | Parameter | Type | Description |
 | --- | --- | --- |

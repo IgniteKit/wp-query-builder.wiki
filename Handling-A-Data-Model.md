@@ -1,19 +1,19 @@
-List of static and public methods to handle a model extended from the [DataModel](https://github.com/10quality/wp-query-builder/wiki/Data-Model) class.
+List of static and public methods to handle a model extended from the [DataModel](https://github.com/IgniteKit/wp-query-builder/wiki/Data-Model) class.
 
 *NOTE:* Samples in this article will be consistent with the model shown in the data model's wiki article.
 
-* [Find](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#find)
-* [Where](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#where)
-* [All](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#all)
-* [Find where](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#find-where)
-* [Insert](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#insert)
-* [Save](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#save)
-* [Update](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#update)
-* [Update all](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#update-all)
-* [Delete](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#delete)
-* [Delete where](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#delete-where)
-* [Count](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#count)
-* [Builder](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model#builder)
+* [Find](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#find)
+* [Where](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#where)
+* [All](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#all)
+* [Find where](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#find-where)
+* [Insert](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#insert)
+* [Save](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#save)
+* [Update](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#update)
+* [Update all](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#update-all)
+* [Delete](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#delete)
+* [Delete where](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#delete-where)
+* [Count](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#count)
+* [Builder](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model#builder)
 
 ***
 

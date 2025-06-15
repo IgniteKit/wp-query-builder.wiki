@@ -1,18 +1,18 @@
-The [QueryBuilder](https://github.com/10quality/wp-query-builder/wiki/Query-Builder) class provides multiple methods to retrieve results.
+The [QueryBuilder](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Builder) class provides multiple methods to retrieve results.
 
-These methods can be used, chained, in conjunction with the [build ones](https://github.com/10quality/wp-query-builder/wiki/Build-A-Query).
+These methods can be used, chained, in conjunction with the [build ones](https://github.com/IgniteKit/wp-query-builder/wiki/Build-A-Query).
 
 ## Content
 
-* [Get results](https://github.com/10quality/wp-query-builder/wiki/Query-Results#get-results)
-* [First row](https://github.com/10quality/wp-query-builder/wiki/Query-Results#first-row)
-* [Get column values](https://github.com/10quality/wp-query-builder/wiki/Query-Results#get-column-values)
-* [Return A Single Value](https://github.com/10quality/wp-query-builder/wiki/Query-Results#return-a-single-value)
-* [Count rows](https://github.com/10quality/wp-query-builder/wiki/Query-Results#count)
-* [Rows found](https://github.com/10quality/wp-query-builder/wiki/Query-Results#rows-found)
-* [Execute with no results](https://github.com/10quality/wp-query-builder/wiki/Query-Results#execute-with-no-results)
-* [Update](https://github.com/10quality/wp-query-builder/wiki/Query-Results#update)
-* [Delete](https://github.com/10quality/wp-query-builder/wiki/Query-Results#delete)
+* [Get results](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#get-results)
+* [First row](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#first-row)
+* [Get column values](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#get-column-values)
+* [Return A Single Value](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#return-a-single-value)
+* [Count rows](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#count)
+* [Rows found](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#rows-found)
+* [Execute with no results](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#execute-with-no-results)
+* [Update](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#update)
+* [Delete](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#delete)
 
 ## Get Results
 

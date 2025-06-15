@@ -1,10 +1,10 @@
-By default, the [QueryBuilder](https://github.com/10quality/wp-query-builder/wiki/Query-Builder) will identify the type of values passed in build methods and will apply sanitization to them.
+By default, the [QueryBuilder](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Builder) will identify the type of values passed in build methods and will apply sanitization to them.
 
 | Build Method | Documentation |
 | --- | --- |
-| `join()` | [Read more](https://github.com/10quality/wp-query-builder/wiki/Build-A-Query#join-statement). |
-| `where()` | [Read more](https://github.com/10quality/wp-query-builder/wiki/Build-A-Query#where-statement). |
-| `keywords()` | [Read more](https://github.com/10quality/wp-query-builder/wiki/Build-A-Query#keywords-statement). |
+| `join()` | [Read more](https://github.com/IgniteKit/wp-query-builder/wiki/Build-A-Query#join-statement). |
+| `where()` | [Read more](https://github.com/IgniteKit/wp-query-builder/wiki/Build-A-Query#where-statement). |
+| `keywords()` | [Read more](https://github.com/IgniteKit/wp-query-builder/wiki/Build-A-Query#keywords-statement). |
 
 ## Supported Values
 

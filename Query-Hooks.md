@@ -1,8 +1,8 @@
-Wordpress hooks related to the [QueryBuilder](https://github.com/10quality/wp-query-builder/wiki/Query-Builder) class.
+Wordpress hooks related to the [QueryBuilder](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Builder) class.
 
 ## Filter: query_builder_get_builder
 
-Triggered when the `get()` method is called (Read [wiki](https://github.com/10quality/wp-query-builder/wiki/Query-Results#get-results)), before the database query is built.
+Triggered when the `get()` method is called (Read [wiki](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#get-results)), before the database query is built.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ add_filter( 'query_builder_get_builder_my_custom_id', function( $builder ) {
 
 ## Filter: query_builder_get_query
 
-Triggered when the `get()` method is called (Read [wiki](https://github.com/10quality/wp-query-builder/wiki/Query-Results#get-results)), after the builder generated a SQL query (string) and before it is executed against the database.
+Triggered when the `get()` method is called (Read [wiki](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#get-results)), after the builder generated a SQL query (string) and before it is executed against the database.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ add_filter( 'query_builder_get_query', function( $query) {
 
 ## Filter: query_builder_first_builder
 
-Triggered when the `first()` method is called (Read [wiki](https://github.com/10quality/wp-query-builder/wiki/Query-Results#first-row)), before the database query is built.
+Triggered when the `first()` method is called (Read [wiki](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#first-row)), before the database query is built.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -80,7 +80,7 @@ Triggered when the `first()` method is called (Read [wiki](https://github.com/10
 
 ## Filter: query_builder_first_query
 
-Triggered when the `first()` method is called (Read [wiki](https://github.com/10quality/wp-query-builder/wiki/Query-Results#first-row)), after the builder generated a SQL query (string) and before it is executed against the database.
+Triggered when the `first()` method is called (Read [wiki](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#first-row)), after the builder generated a SQL query (string) and before it is executed against the database.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -96,7 +96,7 @@ Triggered when the `first()` method is called (Read [wiki](https://github.com/10
 
 ## Filter: query_builder_value_builder
 
-Triggered when the `value()` method is called (Read [wiki](https://github.com/10quality/wp-query-builder/wiki/Query-Results#return-a-single-value)), before the database query is built.
+Triggered when the `value()` method is called (Read [wiki](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#return-a-single-value)), before the database query is built.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -113,7 +113,7 @@ Triggered when the `value()` method is called (Read [wiki](https://github.com/10
 
 ## Filter: query_builder_value_query
 
-Triggered when the `value()` method is called (Read [wiki](https://github.com/10quality/wp-query-builder/wiki/Query-Results#return-a-single-value)), after the builder generated a SQL query (string) and before it is executed against the database.
+Triggered when the `value()` method is called (Read [wiki](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#return-a-single-value)), after the builder generated a SQL query (string) and before it is executed against the database.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -129,7 +129,7 @@ Triggered when the `value()` method is called (Read [wiki](https://github.com/10
 
 ## Filter: query_builder_count_builder
 
-Triggered when the `count()` method is called (Read [wiki](https://github.com/10quality/wp-query-builder/wiki/Query-Results#count)), before the database query is built.
+Triggered when the `count()` method is called (Read [wiki](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#count)), before the database query is built.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ Triggered when the `count()` method is called (Read [wiki](https://github.com/10
 
 ## Filter: query_builder_count_query
 
-Triggered when the `count()` method is called (Read [wiki](https://github.com/10quality/wp-query-builder/wiki/Query-Results#count)), after the builder generated a SQL query (string) and before it is executed against the database.
+Triggered when the `count()` method is called (Read [wiki](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results#count)), after the builder generated a SQL query (string) and before it is executed against the database.
 
 | Parameter | Type | Description |
 | --- | --- | --- |

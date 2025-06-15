@@ -4,12 +4,12 @@ This library is useful when working with custom data tables and data models, and
 
 ## Content
 
-* [Install](https://github.com/10quality/wp-query-builder/wiki/Install)
-* [Query Builder](https://github.com/10quality/wp-query-builder/wiki/Query-Builder)
-  * [Build Statements](https://github.com/10quality/wp-query-builder/wiki/Build-A-Query)
-  * [Sanitization](https://github.com/10quality/wp-query-builder/wiki/Sanitize)
-  * [Results](https://github.com/10quality/wp-query-builder/wiki/Query-Results)
-  * [Hooks](https://github.com/10quality/wp-query-builder/wiki/Query-Hooks)
-* [Data Model](https://github.com/10quality/wp-query-builder/wiki/Data-Model)
-  * [Handling Methods](https://github.com/10quality/wp-query-builder/wiki/Handling-A-Data-Model)
-  * [Hooks](https://github.com/10quality/wp-query-builder/wiki/Data-Model-Hooks)
+* [Install](https://github.com/IgniteKit/wp-query-builder/wiki/Install)
+* [Query Builder](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Builder)
+  * [Build Statements](https://github.com/IgniteKit/wp-query-builder/wiki/Build-A-Query)
+  * [Sanitization](https://github.com/IgniteKit/wp-query-builder/wiki/Sanitize)
+  * [Results](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Results)
+  * [Hooks](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Hooks)
+* [Data Model](https://github.com/IgniteKit/wp-query-builder/wiki/Data-Model)
+  * [Handling Methods](https://github.com/IgniteKit/wp-query-builder/wiki/Handling-A-Data-Model)
+  * [Hooks](https://github.com/IgniteKit/wp-query-builder/wiki/Data-Model-Hooks)

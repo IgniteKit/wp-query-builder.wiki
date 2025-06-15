@@ -1,12 +1,12 @@
 This package provides an abstract **DataModel** class that can be used to create models based on custom data tables.
 
-The data model class is integrated with core Wordpress functions and the [QueryBuilder](https://github.com/10quality/wp-query-builder/wiki/Query-Builder) class to provide versatility and standardization.
+The data model class is integrated with core Wordpress functions and the [QueryBuilder](https://github.com/IgniteKit/wp-query-builder/wiki/Query-Builder) class to provide versatility and standardization.
 
 ## Model Attributes and Properties
 
 This class is an extension of another existent DataModel class, that provides the functionality to create dynamic properties and more.
 
-Before continuing and for the basic model usage, please read see our [PHP data model documentation](https://github.com/10quality/php-data-model).
+Before continuing and for the basic model usage, please read see our [PHP data model documentation](https://github.com/IgniteKit/php-data-model).
 
 ## Usage
 
